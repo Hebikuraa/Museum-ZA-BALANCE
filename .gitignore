@@ -1,0 +1,12 @@
+# Kredensial & token lokal (tidak diunggah demi keamanan & mencegah blokir GitHub Push Protection)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Cache lokal Vercel CLI
+.vercel/
+
+# Berkas sistem OS
+.DS_Store
+Thumbs.db

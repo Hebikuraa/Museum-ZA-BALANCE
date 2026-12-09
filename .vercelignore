@@ -1,0 +1,9 @@
+.git/
+.vercel/
+.env
+.env.*
+unknown file/
+data/
+DEPLOY.md
+database.sql
+database_cloud.sql
